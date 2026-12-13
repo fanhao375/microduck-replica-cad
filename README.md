@@ -7,7 +7,7 @@
 > **模型与打印文件统一在本仓库维护（2026-09-28）。** 主仓已移除旧上游 STL 下载副本。请先选择飞特或 XL330 版本，再核对具体附件；两款舵机的配合件不能混用。
 
 > 📦 **压缩包在 [Releases 页](../../releases)（页面右边栏），不在上面的文件列表里。** 418 MB 的 SolidWorks 不适合塞进 git。
-> 🖨️ 飞特打印工程见下方[打印说明](#打印)。仓库内 3MF 是 **2026-11-19 版（更新了轮滑）**，包含左右通用滑轮支架与合体轮胎（TPU）。[MakerWorld 工程](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)由机械行者Robo 上传，页面提供在 Bambu Studio 中打开的飞特版打印配置；是否同步本仓 11-19 文件仍需核对。
+> 🖨️ **飞特 HD-1910 · 2026-12-13**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-13.3mf?raw=1) · [查看 5 盘摆盘与耗材](#打印) · [腿部钣金和 HUB 开关实拍](#腿部加固与开关安装)
 
 > 📺 **装配视频教程：[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)**，机械行者Robo 一集装一个部件，共 8 集，已更新 6 集 → [分集目录](#装配视频教程)
 
@@ -30,7 +30,7 @@
 | **舵机** | Dynamixel XL330-M288 | 飞特 HD-1910-C001 |
 | **文件** | 57 个 SolidWorks，无后缀 | 77 个 SolidWorks + 13 个 STEP，`-FT` 后缀 |
 | **差别** | — | **舵盘凸出**，8 个配合件改了（[改了什么](#飞特-hd-1910-版改了什么)） |
-| **打印** | 从 [v1.1 SolidWorks 源文件](https://github.com/fanhao375/microduck-replica-cad/releases/tag/v1.1) 按零件导出 STL 后切片；本仓暂无该版整套打印工程 | [`打印/` 3MF](打印/) 为 **11-19 版**（更新了轮滑）；见[版本提示](#打印) |
+| **打印** | 从 [v1.1 SolidWorks 源文件](https://github.com/fanhao375/microduck-replica-cad/releases/tag/v1.1) 按零件导出 STL 后切片，本仓暂无该版整套打印工程 | [12-13 版 3MF](打印/) · [5 盘预览及耗材](#打印) |
 | **实物** | — | 已装出（上图） |
 | **下载** | [`SolidWorks-XL330-v1.1.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v1.1/SolidWorks-XL330-v1.1.zip) 333 MB | [`SolidWorks-FT2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/SolidWorks-FT2026-10-20.zip) 418 MB（v2.2 · 散热孔 + 上腿间隙） |
 
@@ -74,14 +74,14 @@
 
 ### 飞特 HD-1910 打印资料
 
-**当前 CAD 版本：v2.2；打印工程：2026-11-19 更新。** 本次更新了轮滑，包含左右通用滑轮支架与合体轮胎。此前头部上壳增加散热孔、左右上腿优化装配间隙，11-02 版更新右脚踝与头部上壳。CAD 改动见[飞特 v2.2 说明](#飞特-v22-改了什么2026-10-20)，本次打印工程改动见下方[更新说明](#飞特-打印工程-2026-11-19-更新)。
+**打印工程已于 2026-12-13 更新**，增加腿部钣金加固方案和配合 HUB 拨动开关的右壳。可先看[实物安装位置](#腿部加固与开关安装)，再按[五盘预览](#打印)选件。SolidWorks 和 STEP 仍为 [v2.2（2026-10-20）](#飞特-v22-改了什么2026-10-20)。
 
 | 资料 | 下载与使用 |
 |---|---|
-| **3MF 打印工程** | [下载飞特版 Bambu Studio 工程](打印/microduck-飞特版-BambuStudio2026-11-19.3mf)：已排盘，切片前按自己的打印机和材料核对参数，详见[打印说明](#打印) |
+| **3MF 打印工程** | [下载 2026-12-13 飞特版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-13.3mf?raw=1) · 机械行者Robo 已在 Bambu Studio 中排好盘，见[打印说明](#打印) |
 | **SolidWorks 源文件** | [下载 `SolidWorks-FT2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/SolidWorks-FT2026-10-20.zip)：77 个 SolidWorks 文件 |
 | **改动件 STEP** | [下载 `STEP-changed-parts-FT-2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/STEP-changed-parts-FT-2026-10-20.zip)：13 个改动件，不用 SolidWorks 也能开 |
-| **MakerWorld 工程** | [Microduck 飞特版](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)：作者页面提供在 Bambu Studio 中打开的打印配置；使用前核对版本、打印机与材料 |
+| **MakerWorld 工程** | [Microduck 飞特版](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)可用 Bambu Studio 打开。需要本页所示的 12-13 版时，请下载上方仓库内的 3MF。 |
 
 ### Dynamixel XL330 打印资料
 
@@ -142,11 +142,29 @@
 
 ---
 
+## 腿部加固与开关安装
+
+**2026-12-13 · 飞特 HD-1910 版**
+
+- **腿部加固**　用钣金件增强腿部强度。装配时先对齐圆孔和方形开口，再检查钣金与打印件是否贴合。金属件需另备，配套膝支撑的选盘方法见[打印说明](#打印)。
+- **HUB 电源开关**　HUB 分线板增加拨动开关。第 4 盘的右壳已预留开关口，合壳前先试装，确认拨杆能够左右拨动，导线没有被外壳夹住。
+
+<table>
+<tr>
+<td align="center" width="25%"><a href="打印/微信图片_20261213153154_10189_3.jpg"><img src="打印/微信图片_20261213153154_10189_3.jpg" alt="配套钣金件全览" height="224"></a><br><sub>金属件全览</sub></td>
+<td align="center" width="25%"><a href="打印/腿部钣金.jpg"><img src="打印/腿部钣金.jpg" alt="腿部钣金与打印件的孔位配合" height="224"></a><br><sub>腿部钣金贴合位置</sub></td>
+<td align="center" width="25%"><a href="打印/增加开关.jpg"><img src="打印/增加开关.jpg" alt="HUB 分线板、电池触点板与拨动开关的连接实物" height="224"></a><br><sub>HUB 与开关</sub></td>
+<td align="center" width="25%"><a href="打印/加开关.jpg"><img src="打印/加开关.jpg" alt="装入机身后从右壳开口露出的拨动开关" height="224"></a><br><sub>右壳开关位置</sub></td>
+</tr>
+</table>
+
+配套件可在淘宝搜索店铺 **「人人可做机器人」**。选购前请对照上图核对钣金孔位、HUB 版本和开关位置。
+
+---
+
 ## 飞特 打印工程 2026-11-19 更新
 
-- **更新了轮滑**：工程包含 2 个左右通用的 `滑轮支架-左右一样.STEP` 和 4 个 `合体轮胎.STEP`。
-- 打印工程升级为 [2026-11-19 版](打印/microduck-飞特版-BambuStudio2026-11-19.3mf)，排盘及预览同步为 **6 盘、41 个对象**。
-- 第 6 盘命名为“TPU材料”，放置 4 个合体轮胎；切片时需选择 **TPU** 耗材。
+需要轮滑件时，可下载 [11-19 版轮滑工程](https://github.com/fanhao375/microduck-replica-cad/blob/5474cbc9c79a51fc5cac08385688031b99819f09/打印/microduck-飞特版-BambuStudio2026-11-19.3mf?raw=1)。该版包含 2 个左右通用的滑轮支架和 4 个 TPU 合体轮胎，见[当时的排盘预览](https://github.com/fanhao375/microduck-replica-cad/tree/5474cbc9c79a51fc5cac08385688031b99819f09/打印)。
 
 ---
 
@@ -224,33 +242,30 @@
 
 ## 打印
 
-**[`打印/microduck-飞特版-BambuStudio2026-11-19.3mf`](打印/microduck-飞特版-BambuStudio2026-11-19.3mf)** —— 机械行者Robo 排好盘的 Bambu Studio 工程，版本为 **2026-11-19**，更新了轮滑。
+**[下载飞特 HD-1910 版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-13.3mf?raw=1)**　·　2026-12-13　·　机械行者Robo
 
-**已包含 v2.2 所有更新**，并在此基础上 11-02 版更新了右脚踝与头部上壳。头部上壳含散热孔、左右上腿已优化装配间隙。11-19 版更新了轮滑，工程包含 **2 个左右通用滑轮支架、4 个合体轮胎**；合体轮胎已排在第 6 盘“TPU材料”中，切片时使用 TPU。[MakerWorld 在线工程](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)已核对为作者的飞特版页面，提供 Bambu Studio 打开入口；是否同步本仓 11-19 文件仍未核验。
+用 Bambu Studio 打开工程，按下图选择要打印的盘。工程预设为 **Bambu Lab P1S、0.4 mm 喷嘴、0.2 mm 层高**。切片前先切换到自己的打印机和喷嘴，再逐盘核对耗材。
 
-| 项 | 值 |
-|---|---|
-| 打印机 | Bambu Lab **P2S**，0.4 喷嘴 |
-| 耗材 | 工程默认 PLA Basic；第 6 盘合体轮胎使用 **TPU** |
-| 层高 | 0.2 mm |
-| 盘数 | **6 盘**，41 个对象 —— 11-19 工程（轮滑更新） |
+### 五盘摆盘与耗材
+
+常规打印共 **5 盘**。下图取自本版 3MF，点击图片可放大。补打带开关口的右壳选 **第 4 盘**，更换柔性脚底选 **第 5 盘**。
 
 <table>
 <tr>
-<td align="center"><img src="打印/盘1.png" width="180"><br><sub>盘 1</sub></td>
-<td align="center"><img src="打印/盘2.png" width="180"><br><sub>盘 2</sub></td>
-<td align="center"><img src="打印/盘3.png" width="180"><br><sub>盘 3</sub></td>
+<td colspan="2" align="center"><b>第 1 盘 · 灰色 PETG</b><br><a href="打印/盘1.png"><img src="打印/盘1.png" alt="第 1 盘，灰色 PETG，腿部、髋关节电机固定件、电源支架等" width="238"></a><br><sub>腿部、髋关节电机固定件、电源支架等</sub></td>
+<td colspan="2" align="center"><b>第 2 盘 · 橙色 PLA</b><br><a href="打印/盘2.png"><img src="打印/盘2.png" alt="第 2 盘，橙色 PLA，头部下壳、下巴、左右脚踝" width="238"></a><br><sub>头部下壳、下巴、左右脚踝</sub></td>
+<td colspan="2" align="center"><b>第 3 盘 · 黄色 PLA</b><br><a href="打印/盘3.png"><img src="打印/盘3.png" alt="第 3 盘，黄色 PLA，左右脚、眼睛、软嘴顶部和软下巴" width="238"></a><br><sub>左右脚、眼睛、软嘴顶部和软下巴</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="打印/盘4.png" width="180"><br><sub>盘 4</sub></td>
-<td align="center"><img src="打印/盘5.png" width="180"><br><sub>盘 5</sub></td>
-<td align="center"><img src="打印/盘6.png" width="180"><br><sub>盘 6 · 合体轮胎（TPU）</sub></td>
+<td colspan="3" align="center"><b>第 4 盘 · 白色 PLA</b><br><a href="打印/盘4.png"><img src="打印/盘4.png" alt="第 4 盘，白色 PLA，头部上壳、左右机身外壳等，右壳带开关口" width="238"></a><br><sub>头部上壳、左右机身外壳等，右壳带开关口</sub></td>
+<td colspan="3" align="center"><b>第 5 盘 · 黄色 TPU 95A</b><br><a href="打印/盘5.png"><img src="打印/盘5.png" alt="第 5 盘，黄色 TPU 95A，一对柔性脚底，在工程中合为 1 个对象" width="238"></a><br><sub>一对柔性脚底，在工程中合为 1 个对象</sub></td>
 </tr>
 </table>
 
-**怎么用**：先核对舵机版本、所需零件与材料，再用 Bambu Studio 打开工程、检查排盘并切片。软下巴、软嘴顶部与轮胎等柔性件应按 BOM 使用 TPU，不能统一按默认 PLA 打印。使用其他打印机时，应确认切片软件支持导入该 3MF，并按自己的机器重设打印参数。
+- **嘴部用料**　第 3 盘在工程中设为 PLA。[装配 BOM](BOM/README.md) 建议软嘴顶部和软下巴使用 TPU。需要柔软效果时，把这两件移到单独的 TPU 盘切片，脚和眼睛仍用 PLA。
+- **铝件配套膝支撑**　使用铝件加固方案时，再看工程中的第 6 盘，内有 2 个膝支撑。盘名注明 PLA，但两个模型当前都指向 1 号耗材（PETG），请在切片前核对并按配套要求选材。该盘单列在上面 5 盘之外。
 
-耗材、螺丝、热熔螺母的采购在[主仓机械采购清单](https://github.com/fanhao375/microduck-replica/blob/master/docs/机械采购清单.md)。
+[腿部钣金与开关实拍](#腿部加固与开关安装) · [装配清单](BOM/README.md) · [耗材和紧固件采购](https://github.com/fanhao375/microduck-replica/blob/master/docs/机械采购清单.md)
 
 ---
 
