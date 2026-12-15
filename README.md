@@ -7,7 +7,7 @@
 > **模型与打印文件统一在本仓库维护（2026-09-28）。** 主仓已移除旧上游 STL 下载副本。请先选择飞特或 XL330 版本，再核对具体附件；两款舵机的配合件不能混用。
 
 > 📦 **压缩包在 [Releases 页](../../releases)（页面右边栏），不在上面的文件列表里。** 418 MB 的 SolidWorks 不适合塞进 git。
-> 🖨️ **飞特 HD-1910 · 2026-12-13**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-13.3mf?raw=1) · [查看 5 盘摆盘与耗材](#打印) · [HUB 开关实拍](#hub-电源开关安装)
+> 🖨️ **飞特 HD-1910 · 2026-12-15**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-15.3mf?raw=1) · [查看 5 盘摆盘与耗材](#打印) · [HUB 开关实拍](#hub-电源开关安装)
 
 > 📺 **装配视频教程：[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)**，机械行者Robo 一集装一个部件，共 8 集，已更新 6 集 → [分集目录](#装配视频教程)
 
@@ -30,7 +30,7 @@
 | **舵机** | Dynamixel XL330-M288 | 飞特 HD-1910-C001 |
 | **文件** | 57 个 SolidWorks，无后缀 | 77 个 SolidWorks + 13 个 STEP，`-FT` 后缀 |
 | **差别** | — | **舵盘凸出**，8 个配合件改了（[改了什么](#飞特-hd-1910-版改了什么)） |
-| **打印** | 从 [v1.1 SolidWorks 源文件](https://github.com/fanhao375/microduck-replica-cad/releases/tag/v1.1) 按零件导出 STL 后切片，本仓暂无该版整套打印工程 | [12-13 版 3MF](打印/) · [5 盘预览及耗材](#打印) |
+| **打印** | 从 [v1.1 SolidWorks 源文件](https://github.com/fanhao375/microduck-replica-cad/releases/tag/v1.1) 按零件导出 STL 后切片，本仓暂无该版整套打印工程 | [12-15 版 3MF](打印/) · [5 盘预览及耗材](#打印) |
 | **实物** | — | 已装出（上图） |
 | **下载** | [`SolidWorks-XL330-v1.1.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v1.1/SolidWorks-XL330-v1.1.zip) 333 MB | [`SolidWorks-FT2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/SolidWorks-FT2026-10-20.zip) 418 MB（v2.2 · 散热孔 + 上腿间隙） |
 
@@ -74,14 +74,14 @@
 
 ### 飞特 HD-1910 打印资料
 
-**打印工程已于 2026-12-13 更新**，第 4 盘的右壳已预留 HUB 拨动开关口。可先看[开关安装位置](#hub-电源开关安装)，再按[五盘预览](#打印)选件。SolidWorks 和 STEP 仍为 [v2.2（2026-10-20）](#飞特-v22-改了什么2026-10-20)。
+**打印工程已于 2026-12-15 更新**，第 4 盘的右壳已预留 HUB 拨动开关口。可先看[开关安装位置](#hub-电源开关安装)，再按[五盘预览](#打印)选件。SolidWorks 和 STEP 仍为 [v2.2（2026-10-20）](#飞特-v22-改了什么2026-10-20)。
 
 | 资料 | 下载与使用 |
 |---|---|
-| **3MF 打印工程** | [下载 2026-12-13 飞特版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-13.3mf?raw=1) · 机械行者Robo 已在 Bambu Studio 中排好盘，见[打印说明](#打印) |
+| **3MF 打印工程** | [下载 2026-12-15 飞特版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-15.3mf?raw=1) · 机械行者Robo 已在 Bambu Studio 中排好盘，见[打印说明](#打印) |
 | **SolidWorks 源文件** | [下载 `SolidWorks-FT2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/SolidWorks-FT2026-10-20.zip)：77 个 SolidWorks 文件 |
 | **改动件 STEP** | [下载 `STEP-changed-parts-FT-2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/STEP-changed-parts-FT-2026-10-20.zip)：13 个改动件，不用 SolidWorks 也能开 |
-| **MakerWorld 工程** | [Microduck 飞特版](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)可用 Bambu Studio 打开。需要本页所示的 12-13 版时，请下载上方仓库内的 3MF。 |
+| **MakerWorld 工程** | [Microduck 飞特版](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)可用 Bambu Studio 打开。需要本页所示的 12-15 版时，请下载上方仓库内的 3MF。 |
 
 ### Dynamixel XL330 打印资料
 
@@ -239,9 +239,9 @@
 
 ## 打印
 
-**[下载飞特 HD-1910 版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-13.3mf?raw=1)**　·　2026-12-13　·　机械行者Robo
+**[下载飞特 HD-1910 版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-15.3mf?raw=1)**　·　2026-12-15　·　机械行者Robo
 
-用 Bambu Studio 打开工程，按下图选择要打印的盘。工程预设为 **Bambu Lab P1S、0.4 mm 喷嘴、0.2 mm 层高**。切片前先切换到自己的打印机和喷嘴，再逐盘核对耗材。
+用 Bambu Studio 打开工程，按下图选择要打印的盘。工程预设为 **Bambu Lab P2S、0.4 mm 喷嘴、0.2 mm 层高**。切片前先切换到自己的打印机和喷嘴，再逐盘核对耗材。
 
 ### 五盘摆盘与耗材
 
