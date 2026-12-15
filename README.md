@@ -1,12 +1,14 @@
 # Microduck 复刻 · SolidWorks 三维图纸与装配说明书
 
-> **可编辑的 SolidWorks 源文件**（不是 STL），外加一份 21 页的装配安装说明书。**两个版本**：
+> **可编辑的 SolidWorks 源文件**，配套 24 页安装指导书和飞特版离线三维装配网页。**两个版本**：
 > **v2.2 飞特 HD-1910 版**（2026-10-20，散热孔 + 上腿间隙 + BOM 更新）和 **v1.1 原版 XL330 版**（2026-09-15，踝 / 小腿 / 脚同步改了）。
 > 配套主仓：[**fanhao375/microduck-replica**](https://github.com/fanhao375/microduck-replica) —— 整机复刻、电路板与逆向分析都在那边。
 
 > **模型与打印文件统一在本仓库维护（2026-09-28）。** 主仓已移除旧上游 STL 下载副本。请先选择飞特或 XL330 版本，再核对具体附件；两款舵机的配合件不能混用。
 
 > 📦 **压缩包在 [Releases 页](../../releases)（页面右边栏），不在上面的文件列表里。** 418 MB 的 SolidWorks 不适合塞进 git。
+> **装配资料**　[下载 24 页安装指导书（PDF）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf) · [下载图解源表（Excel）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck安装指导书2026-12-14.xlsx) · [飞特版三维装配（离线 HTML）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/MicroDuck-飞特版三维装配.html)
+>
 > 🖨️ **飞特 HD-1910 · 2026-12-15**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-15.3mf?raw=1) · [查看 5 盘摆盘与耗材](#打印) · [HUB 开关实拍](#hub-电源开关安装)
 
 > 📺 **装配视频教程：[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)**，机械行者Robo 一集装一个部件，共 8 集，已更新 6 集 → [分集目录](#装配视频教程)
@@ -100,7 +102,8 @@
 | 要什么 | 在哪 |
 |---|---|
 | **飞特版装配采购清单**（机械行者Robo整理，**2026-11-02，33 项打印件 + 23 项外购件**） | **[在线预览](BOM/README.md)** · **[下载 Excel](BOM/装配BOM-机械行者Robo-2026-11-02-带采购链接.xlsx)**；XL330 的舵机及配套电控需另行核对，同版清单也在[主仓库](https://github.com/fanhao375/microduck-replica/tree/master/BOM)提供 |
-| **装配安装说明书**（21 页 PDF） | [`安装说明书/microduck装配安装说明书.pdf`](安装说明书/microduck装配安装说明书.pdf) |
+| **安装指导书**（2026-12-14） | [下载 PDF（24 页）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf) · [下载 Excel（19 组装配图解）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck安装指导书2026-12-14.xlsx)。PDF 第 20 页介绍 J5 接线，第 21 页标出 5 V 风扇焊点。 |
+| **飞特 HD-1910 三维装配**（平脚版） | [下载离线网页](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/MicroDuck-飞特版三维装配.html)。将文件保存为 `.html`，用 Edge 或 Chrome 打开。可逐件查看 72 个零件，切换原版和双纵筋上壳。 |
 | 📺 **装配视频教程**（共 8 集，已更新 6 集） | [B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)，[分集目录](#装配视频教程)见下文 |
 | **组件图 / 爆炸图**（23 张） | [`组件图/`](组件图/) |
 
@@ -129,7 +132,7 @@
 
 **多出来的**：`HD-1910-c001-dan / -shuang`（单盘 / 双盘舵机模型）、`舵机比较.SLDASM`（两款舵机并排对比）、`飞特电机资料1/`（飞特给的 STEP / DWG / 规格图）。
 
-⚠️ 装配说明书 PDF 和组件图**还是 v1.0 的**，装配顺序和步骤不变，只是舵机换了。
+组件图沿用 v1.0 版。装配时请对照[新版安装指导书](安装说明书/microduck装配安装说明书.pdf)，按所用舵机型号核对配合件。
 
 ---
 
