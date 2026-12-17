@@ -9,7 +9,7 @@
 > 📦 **压缩包在 [Releases 页](../../releases)（页面右边栏），不在上面的文件列表里。** 418 MB 的 SolidWorks 不适合塞进 git。
 > **装配资料**　[下载 24 页安装指导书（PDF）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf) · [下载图解源表（Excel）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck安装指导书2026-12-14.xlsx) · [飞特版三维装配（离线 HTML）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/MicroDuck-飞特版三维装配.html)
 >
-> 🖨️ **飞特 HD-1910 · 2026-12-16**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-16.3mf?raw=1) · [查看 5 盘摆盘与耗材](#打印) · [HUB 开关实拍](#hub-电源开关安装)
+> 🖨️ **飞特 HD-1910 · 2026-12-16**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-16修改.3mf?raw=1) · [查看 5 盘摆盘与耗材](#打印) · [HUB 开关实拍](#hub-电源开关安装)
 
 > 📺 **装配视频教程：[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)**，机械行者Robo 一集装一个部件，共 8 集，已更新 6 集 → [分集目录](#装配视频教程)
 
@@ -80,7 +80,7 @@
 
 | 资料 | 下载与使用 |
 |---|---|
-| **3MF 打印工程** | [下载 2026-12-16 飞特版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-16.3mf?raw=1) · 机械行者Robo 已在 Bambu Studio 中排好盘，见[打印说明](#打印) |
+| **3MF 打印工程** | [下载 2026-12-16 飞特版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-16修改.3mf?raw=1) · 机械行者Robo 已在 Bambu Studio 中排好盘，见[打印说明](#打印) |
 | **SolidWorks 源文件** | [下载 `SolidWorks-FT2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/SolidWorks-FT2026-10-20.zip)：77 个 SolidWorks 文件 |
 | **改动件 STEP** | [下载 `STEP-changed-parts-FT-2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/STEP-changed-parts-FT-2026-10-20.zip)：13 个改动件，不用 SolidWorks 也能开 |
 | **MakerWorld 工程** | [Microduck 飞特版](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)可用 Bambu Studio 打开。需要本页所示的 12-16 版时，请下载上方仓库内的 3MF。 |
@@ -242,7 +242,7 @@
 
 ## 打印
 
-**[下载飞特 HD-1910 版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-16.3mf?raw=1)**　·　2026-12-16　·　机械行者Robo
+**[下载飞特 HD-1910 版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-16修改.3mf?raw=1)**　·　2026-12-16　·　机械行者Robo
 
 用 Bambu Studio 打开工程，按下图选择要打印的盘。工程预设为 **Bambu Lab P2S、0.4 mm 喷嘴、0.2 mm 层高**。切片前先切换到自己的打印机和喷嘴，再逐盘核对耗材。
 
