@@ -9,7 +9,7 @@
 > 📦 **压缩包在 [Releases 页](../../releases)（页面右边栏），不在上面的文件列表里。** 418 MB 的 SolidWorks 不适合塞进 git。
 > **装配资料**　[下载 24 页安装指导书（PDF）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf) · [下载图解源表（Excel）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck安装指导书2026-12-14.xlsx) · [飞特版三维装配（离线 HTML）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/MicroDuck-飞特版三维装配.html)
 >
-> 🖨️ **飞特 HD-1910 · 2026-12-16**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-16修改.3mf?raw=1) · [查看 5 盘摆盘与耗材](#打印) · [HUB 开关实拍](#hub-电源开关安装)
+> 🖨️ **飞特 HD-1910 · V3 · 2026-12-29**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘V3版本%20增加补光灯脸板模型%20BambuStudio2026-12-29.3mf?raw=1) · [查看 6 盘摆盘与耗材](#打印) · [HUB 开关实拍](#hub-电源开关安装)
 
 > 📺 **装配视频教程：[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)**，机械行者Robo 一集装一个部件，共 8 集，已更新 6 集 → [分集目录](#装配视频教程)
 
@@ -32,7 +32,7 @@
 | **舵机** | Dynamixel XL330-M288 | 飞特 HD-1910-C001 |
 | **文件** | 57 个 SolidWorks，无后缀 | 77 个 SolidWorks + 13 个 STEP，`-FT` 后缀 |
 | **差别** | — | **舵盘凸出**，8 个配合件改了（[改了什么](#飞特-hd-1910-版改了什么)） |
-| **打印** | 从 [v1.1 SolidWorks 源文件](https://github.com/fanhao375/microduck-replica-cad/releases/tag/v1.1) 按零件导出 STL 后切片，本仓暂无该版整套打印工程 | [12-16 版 3MF](打印/) · [5 盘预览及耗材](#打印) |
+| **打印** | 从 [v1.1 SolidWorks 源文件](https://github.com/fanhao375/microduck-replica-cad/releases/tag/v1.1) 按零件导出 STL 后切片，本仓暂无该版整套打印工程 | [V3 打印工程](打印/) · [6 盘预览及耗材](#打印) |
 | **实物** | — | 已装出（上图） |
 | **下载** | [`SolidWorks-XL330-v1.1.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v1.1/SolidWorks-XL330-v1.1.zip) 333 MB | [`SolidWorks-FT2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/SolidWorks-FT2026-10-20.zip) 418 MB（v2.2 · 散热孔 + 上腿间隙） |
 
@@ -76,14 +76,14 @@
 
 ### 飞特 HD-1910 打印资料
 
-**打印工程已于 2026-12-16 更新**，已包含轮滑支架与 TPU 合体轮胎，第 4 盘的右壳已预留 HUB 拨动开关口。可先看[开关安装位置](#hub-电源开关安装)，再按[五盘预览](#打印)选件。SolidWorks 和 STEP 仍为 [v2.2（2026-10-20）](#飞特-v22-改了什么2026-10-20)。
+**2026-12-29 更新飞特版 V3 打印工程，新增补光灯脸板模型。** 带灯脸板和镜头座放在[第 6 盘](#打印)。第 4 盘右壳保留 HUB 拨动开关口，见[开关安装位置](#hub-电源开关安装)。SolidWorks 和 STEP 仍为 [v2.2（2026-10-20）](#飞特-v22-改了什么2026-10-20)。
 
 | 资料 | 下载与使用 |
 |---|---|
-| **3MF 打印工程** | [下载 2026-12-16 飞特版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-16修改.3mf?raw=1) · 机械行者Robo 已在 Bambu Studio 中排好盘，见[打印说明](#打印) |
+| **3MF 打印工程** | [下载飞特版 V3 3MF（2026-12-29）](打印/microduck-飞特版-%20机械行者%20拓竹摆盘V3版本%20增加补光灯脸板模型%20BambuStudio2026-12-29.3mf?raw=1) · 机械行者Robo 已在 Bambu Studio 中排好盘，见[打印说明](#打印) |
 | **SolidWorks 源文件** | [下载 `SolidWorks-FT2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/SolidWorks-FT2026-10-20.zip)：77 个 SolidWorks 文件 |
 | **改动件 STEP** | [下载 `STEP-changed-parts-FT-2026-10-20.zip`](https://github.com/fanhao375/microduck-replica-cad/releases/download/v2.2/STEP-changed-parts-FT-2026-10-20.zip)：13 个改动件，不用 SolidWorks 也能开 |
-| **MakerWorld 工程** | [Microduck 飞特版](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)可用 Bambu Studio 打开。需要本页所示的 12-16 版时，请下载上方仓库内的 3MF。 |
+| **MakerWorld 工程** | [Microduck 飞特版](https://makerworld.com.cn/zh/models/2963569-microduck#profileId-3478428)可用 Bambu Studio 打开。需要带补光灯脸板的 V3 版时，请下载上方仓库内的 3MF。 |
 
 ### Dynamixel XL330 打印资料
 
@@ -243,13 +243,15 @@
 
 ## 打印
 
-**[下载飞特 HD-1910 版 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘BambuStudio2026-12-16修改.3mf?raw=1)**　·　2026-12-16　·　机械行者Robo
+**[下载飞特 HD-1910 版 V3 打印工程（3MF）](打印/microduck-飞特版-%20机械行者%20拓竹摆盘V3版本%20增加补光灯脸板模型%20BambuStudio2026-12-29.3mf?raw=1)**　·　2026-12-29　·　机械行者Robo
 
 用 Bambu Studio 打开工程，按下图选择要打印的盘。工程预设为 **Bambu Lab P2S、0.4 mm 喷嘴、0.2 mm 层高**。切片前先切换到自己的打印机和喷嘴，再逐盘核对耗材。
 
-### 五盘摆盘与耗材
+### 六盘摆盘与耗材
 
-本版打印共 **5 盘**。下图取自本版 3MF，点击图片可放大。补打带开关口的右壳选 **第 4 盘**，柔性脚底和轮胎选 **第 5 盘**。轮滑支架在 **第 2 盘**。
+**V3 新增第 6 盘「带补光灯面部模型」**，包含补光灯脸板 V2 和镜头座 V1，预设为灰色 PETG。已有旧版打印件、只想加装补光灯的用户，可单独打印第 6 盘。灯板、连接线和透镜需要另备。
+
+轮滑支架在 **第 2 盘**，带开关口的右壳在 **第 4 盘**，柔性脚底和轮胎在 **第 5 盘**。以下预览取自 V3 工程，点击图片可放大。
 
 <table>
 <tr>
@@ -258,8 +260,9 @@
 <td colspan="2" align="center"><b>第 3 盘 · 黄色 PLA</b><br><a href="打印/盘3.png"><img src="打印/盘3.png" alt="第 3 盘，黄色 PLA，左右脚、眼睛、软嘴顶部和软下巴" width="238"></a><br><sub>左右脚、眼睛、软嘴顶部和软下巴</sub></td>
 </tr>
 <tr>
-<td colspan="3" align="center"><b>第 4 盘 · 白色 PLA</b><br><a href="打印/盘4.png"><img src="打印/盘4.png" alt="第 4 盘，白色 PLA，头部上壳、左右机身外壳等，右壳带开关口" width="238"></a><br><sub>头部上壳、左右机身外壳等，右壳带开关口</sub></td>
-<td colspan="3" align="center"><b>第 5 盘 · 黄色 TPU 95A</b><br><a href="打印/盘5.png"><img src="打印/盘5.png" alt="第 5 盘，黄色 TPU 95A，一对柔性脚底和 4 个合体轮胎" width="238"></a><br><sub>一对柔性脚底和 4 个合体轮胎</sub></td>
+<td colspan="2" align="center"><b>第 4 盘 · 白色 PLA</b><br><a href="打印/盘4.png"><img src="打印/盘4.png" alt="第 4 盘，白色 PLA，头部上壳、左右机身外壳等，右壳带开关口" width="238"></a><br><sub>头部上壳、左右机身外壳等，右壳带开关口</sub></td>
+<td colspan="2" align="center"><b>第 5 盘 · 黄色 TPU 95A</b><br><a href="打印/盘5.png"><img src="打印/盘5.png" alt="第 5 盘，黄色 TPU 95A，一对柔性脚底和 4 个合体轮胎" width="238"></a><br><sub>一对柔性脚底和 4 个合体轮胎</sub></td>
+<td colspan="2" align="center"><b>第 6 盘 · 灰色 PETG</b><br><a href="打印/盘6.png"><img src="打印/盘6.png" alt="第 6 盘，灰色 PETG，补光灯脸板 V2 和镜头座 V1" width="238"></a><br><sub>补光灯脸板 V2、镜头座 V1</sub></td>
 </tr>
 </table>
 
