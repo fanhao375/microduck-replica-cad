@@ -6,12 +6,12 @@
 
 > **模型与打印文件统一在本仓库维护（2026-09-28）。** 主仓已移除旧上游 STL 下载副本。请先选择飞特或 XL330 版本，再核对具体附件；两款舵机的配合件不能混用。
 
-> 📦 **压缩包在 [Releases 页](../../releases)（页面右边栏），不在上面的文件列表里。** 418 MB 的 SolidWorks 不适合塞进 git。
+> 📦 **压缩包在 [Releases 页](https://github.com/fanhao375/microduck-replica-cad/releases)（页面右边栏），不在上面的文件列表里。** 418 MB 的 SolidWorks 不适合塞进 git。
 > **装配资料**　[下载 24 页安装指导书（PDF）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf) · [下载图解源表（Excel）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck安装指导书2026-12-14.xlsx) · [飞特版三维装配（离线 HTML）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/MicroDuck-飞特版三维装配.html)
 >
 > 🖨️ **飞特 HD-1910 · V3 · 2026-12-29**　[下载拓竹 3MF](打印/microduck-飞特版-%20机械行者%20拓竹摆盘V3版本%20增加补光灯脸板模型%20BambuStudio2026-12-29.3mf?raw=1) · [查看 6 盘摆盘与耗材](#打印) · [HUB 开关实拍](#hub-电源开关安装)
 
-> 📺 **装配视频教程：[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)**，机械行者Robo 一集装一个部件，共 8 集，已更新 6 集 → [分集目录](#装配视频教程)
+> 📺 **装配视频教程：[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)**，机械行者Robo 一集装一个部件，已更新至第 12 集 → [分集目录](#装配视频教程)
 
 <div align="center">
   <img src="assets/飞特版装机-正面.jpg" alt="飞特 HD-1910 版装机实物" width="360">
@@ -101,10 +101,10 @@
 
 | 要什么 | 在哪 |
 |---|---|
-| **飞特版装配采购清单**（机械行者Robo整理，**2026-11-02，33 项打印件 + 23 项外购件**） | **[在线预览](BOM/README.md)** · **[下载 Excel](BOM/装配BOM-机械行者Robo-2026-11-02-带采购链接.xlsx)**；XL330 的舵机及配套电控需另行核对，同版清单也在[主仓库](https://github.com/fanhao375/microduck-replica/tree/master/BOM)提供 |
+| **飞特版装配采购清单**（机械行者Robo整理，**2026-12-28 修订，33 项打印件 + 23 项外购件**） | **[在线预览](BOM/README.md)** · **[下载 Excel](BOM/装配BOM-机械行者Robo-2026-11-02-带采购链接.xlsx)**；XL330 的舵机及配套电控需另行核对，同版清单也在[主仓库](https://github.com/fanhao375/microduck-replica/tree/master/BOM)提供 |
 | **安装指导书**（2026-12-14） | [下载 PDF（24 页）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf) · [下载 Excel（19 组装配图解）](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck安装指导书2026-12-14.xlsx)。PDF 第 20 页介绍 J5 接线，第 21 页标出 5 V 风扇焊点。 |
 | **飞特 HD-1910 三维装配**（平脚版） | [下载离线网页](https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/MicroDuck-飞特版三维装配.html)。将文件保存为 `.html`，用 Edge 或 Chrome 打开。可逐件查看 72 个零件，切换原版和双纵筋上壳。 |
-| 📺 **装配视频教程**（共 8 集，已更新 6 集） | [B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)，[分集目录](#装配视频教程)见下文 |
+| 📺 **装配视频教程**（已更新至第 12 集） | [B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)，[分集目录](#装配视频教程)见下文 |
 | **组件图 / 爆炸图**（23 张） | [`组件图/`](组件图/) |
 
 > **为什么源文件放 Releases 不放 git**：SolidWorks 是二进制格式，git 存它既不能 diff 也不能合并，
@@ -211,11 +211,11 @@
 
 ## 装配 BOM
 
-**飞特版 · 机械行者Robo整理 · 2026-11-02：33 项打印件、23 项外购件。** 清单按飞特舵机方案整理，XL330 的舵机及配套电控需另行核对。
+**飞特 HD-1910 · 机械行者Robo 整理 · 2026-12-28 修订**。33 项打印件、23 项外购件。XL330 版的舵机及配套电控请另行核对。
 
 **[在线预览最新版清单](BOM/README.md)** · **[下载完整 Excel](BOM/装配BOM-机械行者Robo-2026-11-02-带采购链接.xlsx)** · [主仓库同版清单](https://github.com/fanhao375/microduck-replica/tree/master/BOM)
 
-清单合计 **2711.75 元**，含手柄。HUB 和结构金属件的类别、数量仍按原表留空。
+清单合计 **2711.75 元**，含手柄。调试线选 **AMP2.0 转 5264 同向**。轮滑版左右脚合计 4 个轮子，每轮 2 个 6×12×3 mm 轴承，共 **8 个**。HUB 和结构金属件的类别、数量按原表留空。
 
 打印与选购前请同时核对：
 
@@ -230,9 +230,9 @@
 
 > 🦆 **人人都可以拥有属于自己的 MicroDuck！**
 
-**💰 项目成本**：硬件成本约为 **2900 多元**。15 个舵机、HAT 板和 IMU 板可以通过 [GitHub 项目](https://github.com/fanhao375/microduck-replica) 参与拼团，也可以根据需求在嘉立创、淘宝等平台自行购买。
+**项目成本**按[配套采购清单](BOM/README.md)中的配置估算，实际支出会随渠道、选件和打印方式变化。可以在嘉立创、淘宝等平台自行采购。
 
-安装教程已经开始在 B 站更新（[装配视频教程](#装配视频教程)），后续还会陆续开源调试教程，帮助大家更方便地完成 MicroDuck 的组装与调试。
+[12 集装配视频](#装配视频教程)从辨认零件讲到舵机标定和烧卡。烧录时请按[主板型号](https://github.com/fanhao375/microduck-replica#按主板下载镜像)下载镜像。
 
 **🤖 为什么要开源？** 希望让更多人能以更低的成本接触和学习具身智能、机器人控制与强化学习，动手实践、从零探索。如果这个项目对你有帮助，点个赞就是对我们最大的支持 ❤️，也欢迎点个 Star ⭐！
 
@@ -308,7 +308,7 @@
 
 ## 装配视频教程
 
-**[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)** —— 机械行者Robo 录的，从零件清单讲起，一集装一个部件。视频是先把腿、躯干、颈、头各自装成组件，跟上面按编号的整机顺序不完全一样，两边对照着看。共 8 集，截至 2026-10-12 已更新 6 集：
+**[B 站合集《MicroDuck 从零安装教程》](https://space.bilibili.com/312747174/lists/9279084?type=season)** · 机械行者Robo 录的，从零件清单讲起，一集装一个部件。视频是先把腿、躯干、颈、头各自装成组件，跟上面按编号的整机顺序不完全一样，两边对照着看。截至 2026-12-13 已更新至第 12 集。
 
 | 集 | 内容 | 时长 |
 |---|---|---|
@@ -318,6 +318,12 @@
 | [第 4 集](https://www.bilibili.com/video/BV1Kwpg6wE9G/) | 躯干组件安装 | 2:29 |
 | [第 5 集](https://www.bilibili.com/video/BV1EEpg6nEkD/) | 颈部安装 | 0:40 |
 | [第 6 集](https://www.bilibili.com/video/BV1aKpE6hEzj/) | 头部安装 | 5:50 |
+| [第 7 集](https://www.bilibili.com/video/BV1qpCyz7E2p/) | 组件安装 | 2:55 |
+| [第 8 集](https://www.bilibili.com/video/BV167CyzDEyK/) | 整机安装 | 2:32 |
+| [第 9 集](https://www.bilibili.com/video/BV13BkSzUEjB/) | 头部接线安装 | 4:06 |
+| [第 10 集](https://www.bilibili.com/video/BV1YZWg62Eq8/) | 躯干接线 | 0:59 |
+| [第 11 集](https://www.bilibili.com/video/BV1Eih46HE8C/) | 舵机 ID 配置与零点标定 | 3:33 |
+| [第 12 集](https://www.bilibili.com/video/BV1hHxe6jE16/) | 镜像烧录 | 7:42 |
 
 ---
 
@@ -424,4 +430,4 @@ STL 网格重建为可编辑的 SolidWorks 参数模型。上游 3D 模型许可
 - 文档文字部分同样按 CC BY-NC-SA 4.0 发布
 - Microduck 是 Pollen Robotics 的商业产品，本仓库不提供任何官方支持
 
-**发现问题**请开 [issue](../../issues)，或到上面两个账号留言。
+**发现问题**请开 [issue](https://github.com/fanhao375/microduck-replica-cad/issues)，或到上面两个账号留言。
